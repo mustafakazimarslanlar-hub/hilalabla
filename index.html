@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>İlk Anneler Günün 🌙</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow-x:hidden;
+    font-family:'Poppins',sans-serif;
+    background:#fff8fb;
+    color:#444;
+}
+
+/* Üst Alan */
+
+.hero{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(255,230,240,0.75),rgba(255,230,240,0.75)),
+    url('https://images.unsplash.com/photo-1516627145497-ae6968895b74?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    position:relative;
+}
+
+.overlay{
+    max-width:850px;
+    backdrop-filter:blur(8px);
+    background:rgba(255,255,255,0.35);
+    border-radius:30px;
+    padding:60px 40px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.hero h1{
+    font-size:85px;
+    font-family:'Caveat',cursive;
+    color:#ff4f7b;
+}
+
+.hero p{
+    margin-top:25px;
+    line-height:2;
+    font-size:21px;
+}
+
+.hero button{
+    margin-top:40px;
+    padding:18px 38px;
+    border:none;
+    border-radius:60px;
+    background:#ff4f7b;
+    color:white;
+    font-size:18px;
+    font-weight:700;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+.hero button:hover{
+    transform:scale(1.08);
+}
+
+/* Hikaye Alanı */
+
+.story-section{
+    padding:120px 20px;
+    position:relative;
+}
+
+.section-title{
+    text-align:center;
+    font-size:55px;
+    color:#ff4f7b;
+    margin-bottom:80px;
+    font-family:'Caveat',cursive;
+}
+
+/* Zaman Çizgisi */
+
+.timeline{
+    position:relative;
+    max-width:1100px;
+    margin:auto;
+}
+
+.timeline::before{
+    content:'';
+    position:absolute;
+    left:50%;
+    top:0;
+    width:5px;
+    height:100%;
+    background:#ffc2d6;
+    transform:translateX(-50%);
+    border-radius:20px;
+}
+
+/* Kart */
+
+.card{
+    width:45%;
+    background:white;
+    border-radius:25px;
+    padding:30px;
+    margin-bottom:60px;
+    position:relative;
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+    transition:0.5s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#ff4f7b;
+    margin-bottom:15px;
+    font-size:28px;
+}
+
+.card p{
+    line-height:1.9;
+    font-size:15px;
+}
+
+/* Sağ Sol */
+
+.left{
+    left:0;
+}
+
+.right{
+    left:55%;
+}
+
+/* Nokta */
+
+.card::before{
+    content:'';
+    position:absolute;
+    width:22px;
+    height:22px;
+    background:#ff4f7b;
+    border-radius:50%;
+    top:40px;
+}
+
+.left::before{
+    right:-58px;
+}
+
+.right::before{
+    left:-58px;
+}
+
+/* Alt Mesaj */
+
+.final{
+    padding:120px 20px;
+    text-align:center;
+    background:linear-gradient(180deg,#fff8fb,#ffe1ec);
+}
+
+.final h2{
+    font-size:65px;
+    color:#ff4f7b;
+    font-family:'Caveat',cursive;
+}
+
+.final p{
+    margin-top:25px;
+    max-width:850px;
+    margin-inline:auto;
+    line-height:2;
+    font-size:20px;
+}
+
+/* Kalpler */
+
+.heart{
+    position:fixed;
+    color:#ff7aa2;
+    animation:float linear infinite;
+    opacity:0.7;
+    z-index:999;
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+        opacity:0;
+    }
+
+    10%{
+        opacity:0.8;
+    }
+
+    100%{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+/* Mobil */
+
+@media(max-width:850px){
+
+    .hero h1{
+        font-size:60px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    .timeline::before{
+        left:20px;
+    }
+
+    .card{
+        width:100%;
+        left:0 !important;
+        padding-left:55px;
+    }
+
+    .card::before{
+        left:8px !important;
+    }
+
+    .section-title{
+        font-size:45px;
+    }
+
+    .final h2{
+        font-size:48px;
+    }
+
+    .final p{
+        font-size:18px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Hero -->
+
+<section class="hero">
+
+    <div class="overlay">
+
+        <h1>İlk Anneler Günün 💖</h1>
+
+        <p>
+            Bazı kadınlar zamanla anne olur...
+            Ama bazıları ilk bakışta bile sevgisiyle “anne” olduğunu hissettirir 🌸
+            Şimdi hayatında yepyeni bir hikâye başladı...
+        </p>
+
+        <button onclick="scrollStory()">
+            Hikayeyi Gör 🌙
+        </button>
+
+    </div>
+
+</section>
+
+<!-- Hikaye -->
+
+<section class="story-section" id="story">
+
+    <h2 class="section-title">
+        Yeni Bir Hayat Başladı ✨
+    </h2>
+
+    <div class="timeline">
+
+        <div class="card left">
+
+            <h3>👶 İlk Gülüş</h3>
+
+            <p>
+                Belki küçücük bir gülümseme...
+                Ama senin için dünyadaki
+                en değerli şey artık o oldu 💕
+            </p>
+
+        </div>
+
+        <div class="card right">
+
+            <h3>🧸 Uykusuz Geceler</h3>
+
+            <p>
+                Yorucu olabilir...
+                Ama bir bebeğin sana sarılması
+                bütün yorgunluğu unutturur 🌷
+            </p>
+
+        </div>
+
+        <div class="card left">
+
+            <h3>🌸 İlk Anneler Günün</h3>
+
+            <p>
+                Bu sadece bir gün değil...
+                Hayatının en özel yolculuğunun
+                ilk kutlaması 💖
+            </p>
+
+        </div>
+
+        <div class="card right">
+
+            <h3>💞 Sonsuz Sevgi</h3>
+
+            <p>
+                Artık biri senin sesinle sakinleşecek,
+                senin kokunla huzur bulacak
+                ve seni dünyanın merkezi görecek ✨
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Final -->
+
+<section class="final">
+
+    <h2>
+        Dünyanın En Güzel Unvanı: Anne 🌙
+    </h2>
+
+    <p>
+        Yeni annenin ilk anneler günü kutlu olsun...
+        Minik mucizenizle birlikte
+        sevgi dolu, sağlıklı ve unutulmaz yıllarınız olsun 💖
+    </p>
+
+</section>
+
+<script>
+
+/* Kalpler */
+
+function createHeart(){
+
+    const heart=document.createElement("div");
+
+    heart.classList.add("heart");
+
+    heart.innerHTML="❤";
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.bottom="-20px";
+
+    heart.style.fontSize=
+        Math.random()*20+15+"px";
+
+    heart.style.animationDuration=
+        Math.random()*5+5+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },10000);
+}
+
+setInterval(createHeart,300);
+
+/* Kaydır */
+
+function scrollStory(){
+
+    document.getElementById("story")
+    .scrollIntoView({
+        behavior:"smooth"
+    });
+}
+
+</script>
+
+</body>
+</html>
